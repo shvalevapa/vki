@@ -1,5 +1,5 @@
-import Groups from '@/components/Groups/Groups';
 import Page from '@/components/layout/Page/Page';
+import Students from '@/components/Students/Students';
 import { type Metadata } from 'next/types';
 
 export const metadata: Metadata = {
@@ -9,8 +9,8 @@ export const metadata: Metadata = {
 
 const GroupsPage = (): React.ReactNode => (
   <Page>
-    <h1>Группы</h1>
-    <Groups />
+    <h1>Студенты</h1>
+    <Students />
   </Page>
 );
 
